@@ -1,0 +1,10 @@
+﻿<Window x:Class="it2a_spol_blind_map.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Slepá mapa" Height="450" Width="800">
+    <Grid>
+        <Image Name="MapImage" Source="/czechia.png" Stretch="Uniform" 
+               SizeChanged="MapImage_SizeChanged" MouseDown="MapImage_MouseDown"/>
+        <Canvas Name="OverlayCanvas"/>
+    </Grid>
+</Window>
